@@ -25,6 +25,10 @@ const foodSchema = new mongoose.Schema(
         available: {
             type: Boolean,
             default: true
+        },
+        images: {
+            type: [String],
+            default: []
         }
     },
     {

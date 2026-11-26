@@ -5,7 +5,6 @@ const cors = require("cors");
 const dotenv = require("dotenv");
 
 const connectDB = require("./config/db");
-const seedAdmin = require("./config/seedAdmin");
 const { notFound, errorHandler } = require("./middleware/errorHandler");
 
 dotenv.config();
@@ -13,11 +12,11 @@ dotenv.config();
 const app = express();
 
 // Middleware
-app.use(express.json());
+app.use(express.json({ limit: "10mb" }));
 app.use(cors());
 
 // Database connection
-connectDB().then(() => seedAdmin());
+connectDB();
 
 // Routes
 app.use("/api/customers", require("./routes/customerRoutes"));

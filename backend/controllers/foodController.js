@@ -24,6 +24,20 @@ const getAllFoods = asyncHandler(async (req, res) => {
     });
 });
 
+// Public: Get Single Food by ID
+const getFoodById = asyncHandler(async (req, res) => {
+    const food = await Food.findById(req.params.id);
+
+    if (!food) {
+        throw new AppError("Food item not found", 404);
+    }
+
+    res.status(200).json({
+        success: true,
+        data: food
+    });
+});
+
 // Admin: Update Food
 const updateFood = asyncHandler(async (req, res) => {
     const food = await Food.findByIdAndUpdate(
@@ -60,6 +74,7 @@ const deleteFood = asyncHandler(async (req, res) => {
 module.exports = {
     createFood,
     getAllFoods,
+    getFoodById,
     updateFood,
     deleteFood
 };
