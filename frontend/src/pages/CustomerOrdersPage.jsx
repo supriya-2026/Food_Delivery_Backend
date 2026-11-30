@@ -28,6 +28,7 @@ const statusVariant = (status) => {
 
 export const CustomerOrdersPage = () => {
     const { toast } = useToast();
+
     const [orders, setOrders] = useState([]);
     const [filter, setFilter] = useState("All");
     const [selectedId, setSelectedId] = useState(null);
