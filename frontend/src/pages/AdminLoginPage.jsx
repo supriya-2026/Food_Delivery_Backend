@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Navigate, useNavigate } from "react-router-dom";
 import { loginAdmin } from "../api/authApi";
 import { useAuth } from "../context/AuthContext";
 import { useToast } from "../context/ToastContext";
@@ -13,9 +13,13 @@ export const AdminLoginPage = () => {
     const [fieldErrors, setFieldErrors] = useState({});
     const [loading, setLoading] = useState(false);
 
-    const { saveSession } = useAuth();
+    const { token, role, saveSession } = useAuth();
     const { toast } = useToast();
     const navigate = useNavigate();
+
+    if (token && role === "admin") {
+        return <Navigate to="/admin" replace />;
+    }
 
     const validate = () => {
         const errors = {};
