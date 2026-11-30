@@ -29,13 +29,15 @@ const registerAdmin = asyncHandler(async (req, res) => {
 // Admin Login (supports phone or email)
 const loginAdmin = asyncHandler(async (req, res) => {
     const { phone, email, password } = req.body;
-
+console.log("Login request received:", { phone, email, password });
     if (!phone && !email) {
         throw new AppError("Phone or email is required", 400);
     }
 
-    const query = phone ? { phone } : { email };
+    const query = {email};
+    console.log("Querying admin with:", query);
     const admin = await Admin.findOne(query);
+    console.log("Admin found:", admin);
     if (!admin || admin.password !== password) {
         throw new AppError("Invalid credentials", 401);
     }
