@@ -10,6 +10,7 @@ import { HomePage } from "./pages/HomePage";
 import { MenuPage } from "./pages/MenuPage";
 import { FoodDetailPage } from "./pages/FoodDetailPage";
 import { CustomerAuthPage } from "./pages/CustomerAuthPage";
+import { CartPage } from "./pages/CartPage";
 import { CustomerOrdersPage } from "./pages/CustomerOrdersPage";
 import { AdminLoginPage } from "./pages/AdminLoginPage";
 import { AdminDashboardPage } from "./pages/AdminDashboardPage";
@@ -29,6 +30,14 @@ export default function App() {
                                     <Route path="/foods/:id" element={<FoodDetailPage />} />
                                     <Route path="/login" element={<CustomerAuthPage />} />
                                     <Route path="/admin/login" element={<AdminLoginPage />} />
+                                    <Route
+                                        path="/cart"
+                                        element={
+                                            <ProtectedRoute allowedRole="customer" redirectTo="/login">
+                                                <CartPage />
+                                            </ProtectedRoute>
+                                        }
+                                    />
                                     <Route
                                         path="/orders"
                                         element={

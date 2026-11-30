@@ -6,6 +6,7 @@ import { useToast } from "../context/ToastContext";
 import { Button } from "../components/ui/button";
 import { Input } from "../components/ui/input";
 import { Card, CardContent } from "../components/ui/card";
+import { Select } from "../components/ui/select";
 import {
     Table,
     TableBody,
@@ -205,7 +206,7 @@ export const AdminDashboardPage = () => {
     }, [customers, searchQuery]);
 
     return (
-        <main className="mx-auto max-w-6xl px-5 py-9">
+        <main className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-9">
             <div className="mb-6 flex flex-col justify-between gap-4 border-b border-border pb-5 sm:flex-row sm:items-end">
                 <div>
                     <p className="mb-1 text-xs font-medium uppercase tracking-widest text-primary">
@@ -512,17 +513,11 @@ export const AdminDashboardPage = () => {
                                 <TableCell>{order.quantity}</TableCell>
                                 <TableCell>₹{Number(order.totalPrice).toFixed(2)}</TableCell>
                                 <TableCell>
-                                    <select
-                                        className="h-8 rounded-md border border-input bg-card px-2.5 text-sm text-foreground focus-visible:outline-none focus-visible:border-primary"
+                                    <Select
                                         value={order.status}
-                                        onChange={(e) => handleStatusChange(order._id, e.target.value)}
-                                    >
-                                        {ORDER_STATUSES.map((st) => (
-                                            <option key={st} value={st}>
-                                                {st}
-                                            </option>
-                                        ))}
-                                    </select>
+                                        options={ORDER_STATUSES}
+                                        onChange={(newStatus) => handleStatusChange(order._id, newStatus)}
+                                    />
                                 </TableCell>
                             </TableRow>
                         ))}

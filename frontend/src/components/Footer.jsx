@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 export const Footer = () => {
     return (
         <footer className="border-t border-border bg-card">
-            <div className="mx-auto grid max-w-6xl gap-8 px-5 py-12 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mx-auto grid max-w-7xl gap-8 px-5 py-12 sm:grid-cols-2 lg:grid-cols-4">
                 <div className="space-y-2.5 lg:col-span-2">
                     <Link to="/" className="font-serif text-xl text-foreground">
                         SpeedyEats
@@ -56,7 +56,7 @@ export const Footer = () => {
             </div>
 
             <div className="border-t border-border">
-                <div className="mx-auto flex max-w-6xl flex-col justify-between gap-2 px-5 py-4 text-xs text-muted-foreground sm:flex-row">
+                <div className="mx-auto flex max-w-7xl flex-col justify-between gap-2 px-5 py-4 text-xs text-muted-foreground sm:flex-row">
                     <span>© {new Date().getFullYear()} SpeedyEats. All rights reserved.</span>
                     <span>Freshness &amp; quality, delivered daily.</span>
                 </div>

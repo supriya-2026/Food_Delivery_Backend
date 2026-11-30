@@ -58,7 +58,7 @@ export const AdminLoginPage = () => {
     };
 
     return (
-        <main className="mx-auto flex max-w-6xl justify-center px-5 py-12">
+        <main className="mx-auto flex max-w-7xl justify-center px-5 py-12">
             <Card className="w-full max-w-md">
                 <CardContent className="p-7">
                     <h1 className="font-serif text-2xl text-foreground">Admin Sign In</h1>

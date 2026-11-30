@@ -86,7 +86,7 @@ export const MenuPage = () => {
     };
 
     return (
-        <main className="mx-auto max-w-6xl px-5 py-9">
+        <main className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-9">
             <div className="flex flex-col justify-between gap-4 border-b border-border pb-6 sm:flex-row sm:items-end">
                 <div>
                     <p className="mb-1.5 text-xs font-medium uppercase tracking-widest text-primary">

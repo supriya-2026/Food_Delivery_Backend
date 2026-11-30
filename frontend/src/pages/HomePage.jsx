@@ -57,7 +57,7 @@ export const HomePage = () => {
         <main>
             {/* Editorial Split Hero */}
             <section className="border-b border-border bg-card">
-                <div className="mx-auto grid max-w-6xl gap-10 px-5 py-12 lg:grid-cols-12 lg:items-center lg:py-16">
+                <div className="mx-auto grid max-w-7xl gap-10 px-5 py-12 lg:grid-cols-12 lg:items-center lg:py-16">
                     <div className="space-y-6 lg:col-span-6">
                         <p className="text-xs font-medium uppercase tracking-widest text-primary">
                             Fast delivery at your doorstep
@@ -118,7 +118,7 @@ export const HomePage = () => {
             </section>
 
             {/* Categories & Popular Dishes */}
-            <section className="mx-auto max-w-6xl px-5 py-14">
+            <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14">
                 <div className="flex flex-col justify-between gap-4 border-b border-border pb-4 sm:flex-row sm:items-end">
                     <div>
                         <p className="text-xs font-medium uppercase tracking-widest text-primary">
@@ -223,7 +223,7 @@ export const HomePage = () => {
 
             {/* Editorial Why Choose SpeedyEats */}
             <section className="border-t border-border bg-muted/50">
-                <div className="mx-auto max-w-6xl px-5 py-14">
+                <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14">
                     <div className="mb-10 max-w-xl">
                         <p className="text-xs font-medium uppercase tracking-widest text-primary">
                             Why SpeedyEats

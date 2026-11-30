@@ -45,7 +45,7 @@ export const CustomerAuthPage = () => {
     };
 
     return (
-        <main className="mx-auto flex max-w-6xl justify-center px-5 py-12">
+        <main className="mx-auto flex max-w-7xl justify-center px-5 py-12">
             <Card className="w-full max-w-md">
                 <CardContent className="p-7">
                     <div className="mb-6 grid grid-cols-2 border-b border-border">

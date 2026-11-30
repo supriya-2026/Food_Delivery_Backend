@@ -53,7 +53,7 @@ export const FoodDetailPage = () => {
 
     if (loading) {
         return (
-            <main className="mx-auto max-w-6xl px-5 py-12">
+            <main className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
                 <p className="text-sm text-muted-foreground">Loading dish details...</p>
             </main>
         );
@@ -61,7 +61,7 @@ export const FoodDetailPage = () => {
 
     if (!food) {
         return (
-            <main className="mx-auto max-w-6xl px-5 py-12">
+            <main className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
                 <p className="mb-4 text-sm text-muted-foreground">Dish not found.</p>
                 <Link to="/">
                     <Button variant="secondary">Back to Menu</Button>
@@ -82,7 +82,7 @@ export const FoodDetailPage = () => {
     };
 
     return (
-        <main className="mx-auto max-w-6xl px-5 py-9">
+        <main className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-9">
             <Link
                 to="/"
                 className="mb-6 inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground"
